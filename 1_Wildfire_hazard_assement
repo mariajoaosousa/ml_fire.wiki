@@ -35,7 +35,7 @@ Drought Code (**DC**) – numeric rating of the average moisture content of deep
 
 
 
-#### Fire behaviour indices
+#### Fire behavior indices
 
 
 Initial Spread Index (**ISI**) – numeric rating of the expected rate of fire spread. It combines the effects of wind and the FFMC on rate of spread without the influence of variable quantities of fuel.
@@ -46,7 +46,7 @@ Buildup Index (**BUI**) – numeric rating of the total amount of fuel available
 Fire Weather Index (**FWI**) – numeric rating of fire intensity. It combines the Initial Spread Index and the Buildup Index. It is suitable as a general index of fire danger throughout the forested areas of Canada.
 
 
-In addition to these ratings, the FWI system also provides the Daily Severity Rating (DSR), which relates to the difficulty of controling fires. It is based on the Fire Weather Index but more accurately reflects the expected efforts required for fire suppression.
+In addition to these ratings, the FWI system also provides the Daily Severity Rating (**DSR**), which relates to the difficulty of controling fires. It is based on the Fire Weather Index but more accurately reflects the expected efforts required for fire suppression.
 
 
 

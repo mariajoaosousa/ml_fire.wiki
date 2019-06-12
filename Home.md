@@ -8,7 +8,7 @@ The content covers concepts related wildfire hazard and fire data characteristic
 
 **Contents**  
 1. Wildfire hazard assessment
-2. Proposed Approach - KDD, systems engineering modeling perspective
+2. Proposed Approach
 3. Data partitioning by regional segmentation
 4. Feature selection
 5. Modeling using Deep Neural Networks
